@@ -1,0 +1,6 @@
+# Orca worktree setup — this repo is markdown/JSON only (no build toolchain),
+# so setup only copies gitignored local files listed in .worktreeinclude.
+scripts:
+  setup: |
+    set -e
+    bunx @pleaseai/worktreeinclude "$ORCA_ROOT_PATH" "$ORCA_WORKTREE_PATH"

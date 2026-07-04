@@ -1,0 +1,26 @@
+{
+  "name": "run-verify",
+  "displayName": "Run Verify",
+  "description": "Run and verify code changes by driving the real app — launch it, interact with it, capture evidence. Ships the run, verify, and run-skill-generator skills for Claude Code, Codex, and Antigravity.",
+  "version": "0.1.0",
+  "author": {
+    "name": "PassionFactory"
+  },
+  "category": "Development",
+  "homepage": "https://github.com/pleaseai/run-verify-plugin",
+  "repository": "https://github.com/pleaseai/run-verify-plugin",
+  "license": "MIT",
+  "keywords": [
+    "run",
+    "verify",
+    "verification",
+    "e2e",
+    "smoke-test",
+    "runtime-observation",
+    "cross-agent"
+  ],
+  "tags": [
+    "workflow",
+    "testing"
+  ]
+}

@@ -1,0 +1,5 @@
+# .worktreeinclude — gitignored files to copy into new worktrees.
+.env
+.env.local
+.env.*.local
+.claude/settings.local.json
